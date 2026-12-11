@@ -68,19 +68,28 @@ main{
 }
 .head{
     display:flex;
-    border:2px solid rgb(0, 0, 0);
-    flex-direction: column;
-}
+    flex-direction:column;
+} 
+
 .vernagir{
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
 }
+.card-head{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    height:200px;
+    width:500px;
+    gap:15px;
+}
+
 .card{
     display: flex;
-    flex-direction: column;
-    border:2px solid rgb(13, 14, 13);
+    flex-direction:column;
+    border:2px solid rgb(0, 0, 0);
+    background-color:rgb(236, 234, 234);
+    padding:22px 30px;
     border-radius:17px;
-    padding:8px 17px;
-
 }
